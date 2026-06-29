@@ -45,3 +45,17 @@ pip install pandas scikit-learn hazm matplotlib seaborn
 jupyter notebook sentiment_analysis.ipynb
 ```
 **نکته:** فایل دیتاست باید جدا از Kaggle دانلود و در
+
+
+
+## 🤗 مدل Fine-tuned (ParsBERT)
+
+علاوه بر مدل پایه (TF-IDF + Random Forest)، نسخه‌ی fine-tune شده‌ی ParsBERT هم آموزش داده شد:
+
+| مدل | Accuracy | F1-Score |
+|---|---|---|
+| TF-IDF + Random Forest (baseline) | 0.849 | 0.850 |
+| **ParsBERT (fine-tuned)** | **0.866** | **0.860** |
+
+مدل روی Hugging Face Hub منتشر شده و قابل استفاده‌ست:
+👉 [Hannasph/parsbert-persian-sentiment](https://huggingface.co/Hannasph/parsbert-persian-sentiment)
